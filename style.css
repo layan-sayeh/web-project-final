@@ -1,0 +1,165 @@
+/* Warm, cozy café look to match the photos */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5efe6;          /* warm cream */
+  color: #5a4636;               /* soft coffee brown */
+  margin: 40px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 2.5rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+#shop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background: #fffaf3;
+  border-radius: 16px;
+  padding: 12px 12px 18px;
+  width: 210px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(90, 70, 54, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 260px;                /* tall, like Pinterest pins */
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  margin: 12px 0 4px;
+}
+
+.card p {
+  margin: 0;
+  color: #a07855;               /* caramel */
+  font-weight: bold;
+}
+
+/* bonus task */
+.sale { border: 2px solid #c0392b; }
+
+/* ---------- New for Lecture 26: header with the cart ---------- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 960px;
+  margin: 0 auto 30px;
+}
+
+header h1 { margin: 0; }
+
+.cart-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fffaf3;
+  border-radius: 12px;
+  padding: 10px 18px;
+  box-shadow: 0 4px 12px rgba(90, 70, 54, 0.15);
+}
+
+.cart-info p { margin: 0; font-weight: bold; }
+
+/* the bag icon with the number badge on its corner */
+.cart-icon {
+  position: relative;          /* the badge is placed relative to the icon */
+  width: 36px;
+}
+
+.cart-icon img {
+  width: 36px;
+  display: block;
+}
+
+#count {
+  position: absolute;          /* sits on top of the icon */
+  bottom: -6px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;          /* makes it a circle */
+  background: #2b211a;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* the Add to cart button on every card */
+.card button {
+  margin-top: 12px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #5a4636;
+  color: #fffaf3;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.card button:hover { background: #a07855; }
+.card button:focus { outline: 3px solid #a07855; outline-offset: 2px; }
+
+/* ---------- New for Lecture 27: filter buttons and search ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 30px;
+}
+
+.filters button {
+  padding: 8px 18px;
+  border: 2px solid #5a4636;
+  border-radius: 20px;
+  background: transparent;
+  color: #5a4636;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filters button:hover,
+.filters button.active {
+  background: #5a4636;
+  color: #fffaf3;
+}
+
+.filters input {
+  padding: 8px 14px;
+  border: 2px solid #d8c8b4;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  min-width: 200px;
+}
+
+.filters button:focus,
+.filters input:focus {
+  outline: 3px solid #a07855;
+  outline-offset: 2px;
+}
+
+.empty {
+  text-align: center;
+  font-size: 1.1rem;
+}
